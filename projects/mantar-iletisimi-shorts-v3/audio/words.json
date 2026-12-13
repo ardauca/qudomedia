@@ -1,0 +1,751 @@
+[
+  {
+    "index": 0,
+    "word": "Dur",
+    "clean": "dur",
+    "start": 0.17,
+    "end": 0.435
+  },
+  {
+    "index": 1,
+    "word": "bir",
+    "clean": "bir",
+    "start": 0.615,
+    "end": 0.774
+  },
+  {
+    "index": 2,
+    "word": "dakika",
+    "clean": "dakika",
+    "start": 0.774,
+    "end": 1.198
+  },
+  {
+    "index": 3,
+    "word": "Ormanda",
+    "clean": "ormanda",
+    "start": 2.122,
+    "end": 2.726
+  },
+  {
+    "index": 4,
+    "word": "yürürken",
+    "clean": "yürürken",
+    "start": 2.726,
+    "end": 3.171
+  },
+  {
+    "index": 5,
+    "word": "ağaçları",
+    "clean": "ağaçları",
+    "start": 3.181,
+    "end": 3.53
+  },
+  {
+    "index": 6,
+    "word": "sessiz",
+    "clean": "sessiz",
+    "start": 3.531,
+    "end": 3.912
+  },
+  {
+    "index": 7,
+    "word": "mi",
+    "clean": "mi",
+    "start": 3.912,
+    "end": 4.007
+  },
+  {
+    "index": 8,
+    "word": "sanıyorsun",
+    "clean": "sanıyorsun",
+    "start": 4.008,
+    "end": 4.612
+  },
+  {
+    "index": 9,
+    "word": "Oysa",
+    "clean": "oysa",
+    "start": 4.768,
+    "end": 5.102
+  },
+  {
+    "index": 10,
+    "word": "tam",
+    "clean": "tam",
+    "start": 5.232,
+    "end": 5.437
+  },
+  {
+    "index": 11,
+    "word": "ayaklarının",
+    "clean": "ayaklarının",
+    "start": 5.437,
+    "end": 5.965
+  },
+  {
+    "index": 12,
+    "word": "altında",
+    "clean": "altında",
+    "start": 5.965,
+    "end": 6.353
+  },
+  {
+    "index": 13,
+    "word": "devasa",
+    "clean": "devasa",
+    "start": 6.353,
+    "end": 6.87
+  },
+  {
+    "index": 14,
+    "word": "bir",
+    "clean": "bir",
+    "start": 6.881,
+    "end": 7.032
+  },
+  {
+    "index": 15,
+    "word": "internet",
+    "clean": "internet",
+    "start": 7.031,
+    "end": 7.462
+  },
+  {
+    "index": 16,
+    "word": "ağı",
+    "clean": "ağı",
+    "start": 7.473,
+    "end": 7.624
+  },
+  {
+    "index": 17,
+    "word": "çalışıyor",
+    "clean": "çalışıyor",
+    "start": 7.624,
+    "end": 8.152
+  },
+  {
+    "index": 18,
+    "word": "Üstelik",
+    "clean": "üstelik",
+    "start": 8.43,
+    "end": 9.039
+  },
+  {
+    "index": 19,
+    "word": "bu",
+    "clean": "bu",
+    "start": 9.06,
+    "end": 9.201
+  },
+  {
+    "index": 20,
+    "word": "ağın",
+    "clean": "ağın",
+    "start": 9.201,
+    "end": 9.44
+  },
+  {
+    "index": 21,
+    "word": "mimarı",
+    "clean": "mimarı",
+    "start": 9.44,
+    "end": 9.842
+  },
+  {
+    "index": 22,
+    "word": "ağaçlar",
+    "clean": "ağaçlar",
+    "start": 9.843,
+    "end": 10.245
+  },
+  {
+    "index": 23,
+    "word": "değil",
+    "clean": "değil",
+    "start": 10.245,
+    "end": 10.604
+  },
+  {
+    "index": 24,
+    "word": "mantarlar",
+    "clean": "mantarlar",
+    "start": 10.701,
+    "end": 11.31
+  },
+  {
+    "index": 25,
+    "word": "Milyarlarca",
+    "clean": "milyarlarca",
+    "start": 11.504,
+    "end": 12.359
+  },
+  {
+    "index": 26,
+    "word": "mikroskobik",
+    "clean": "mikroskobik",
+    "start": 12.359,
+    "end": 12.995
+  },
+  {
+    "index": 27,
+    "word": "mantar",
+    "clean": "mantar",
+    "start": 13.006,
+    "end": 13.368
+  },
+  {
+    "index": 28,
+    "word": "ipliği",
+    "clean": "ipliği",
+    "start": 13.368,
+    "end": 13.62
+  },
+  {
+    "index": 29,
+    "word": "tüm",
+    "clean": "tüm",
+    "start": 13.62,
+    "end": 13.817
+  },
+  {
+    "index": 30,
+    "word": "kökleri",
+    "clean": "kökleri",
+    "start": 13.818,
+    "end": 14.202
+  },
+  {
+    "index": 31,
+    "word": "birbirine",
+    "clean": "birbirine",
+    "start": 14.201,
+    "end": 14.607
+  },
+  {
+    "index": 32,
+    "word": "bağlıyor",
+    "clean": "bağlıyor",
+    "start": 14.607,
+    "end": 15.035
+  },
+  {
+    "index": 33,
+    "word": "Peki",
+    "clean": "peki",
+    "start": 15.333,
+    "end": 15.575
+  },
+  {
+    "index": 34,
+    "word": "bunu",
+    "clean": "bunu",
+    "start": 15.606,
+    "end": 15.806
+  },
+  {
+    "index": 35,
+    "word": "bedava",
+    "clean": "bedava",
+    "start": 15.805,
+    "end": 16.183
+  },
+  {
+    "index": 36,
+    "word": "mı",
+    "clean": "mı",
+    "start": 16.183,
+    "end": 16.277
+  },
+  {
+    "index": 37,
+    "word": "yapıyorlar",
+    "clean": "yapıyorlar",
+    "start": 16.278,
+    "end": 16.824
+  },
+  {
+    "index": 38,
+    "word": "Tabii",
+    "clean": "tabii",
+    "start": 17.762,
+    "end": 18.088
+  },
+  {
+    "index": 39,
+    "word": "ki",
+    "clean": "ki",
+    "start": 18.098,
+    "end": 18.235
+  },
+  {
+    "index": 40,
+    "word": "hayır",
+    "clean": "hayır",
+    "start": 18.234,
+    "end": 18.539
+  },
+  {
+    "index": 41,
+    "word": "Ağaçlar",
+    "clean": "ağaçlar",
+    "start": 18.724,
+    "end": 19.289
+  },
+  {
+    "index": 42,
+    "word": "güneşten",
+    "clean": "güneşten",
+    "start": 19.289,
+    "end": 19.745
+  },
+  {
+    "index": 43,
+    "word": "ürettiği",
+    "clean": "ürettiği",
+    "start": 19.746,
+    "end": 20.05
+  },
+  {
+    "index": 44,
+    "word": "şekeri",
+    "clean": "şekeri",
+    "start": 20.05,
+    "end": 20.409
+  },
+  {
+    "index": 45,
+    "word": "veriyor",
+    "clean": "veriyor",
+    "start": 20.409,
+    "end": 20.789
+  },
+  {
+    "index": 46,
+    "word": "mantarlar",
+    "clean": "mantarlar",
+    "start": 21.007,
+    "end": 21.529
+  },
+  {
+    "index": 47,
+    "word": "ise",
+    "clean": "ise",
+    "start": 21.528,
+    "end": 21.734
+  },
+  {
+    "index": 48,
+    "word": "topraktan",
+    "clean": "topraktan",
+    "start": 21.735,
+    "end": 22.311
+  },
+  {
+    "index": 49,
+    "word": "su",
+    "clean": "su",
+    "start": 22.311,
+    "end": 22.474
+  },
+  {
+    "index": 50,
+    "word": "ve",
+    "clean": "ve",
+    "start": 22.474,
+    "end": 22.583
+  },
+  {
+    "index": 51,
+    "word": "mineral",
+    "clean": "mineral",
+    "start": 22.583,
+    "end": 22.953
+  },
+  {
+    "index": 52,
+    "word": "taşıyor",
+    "clean": "taşıyor",
+    "start": 22.963,
+    "end": 23.365
+  },
+  {
+    "index": 53,
+    "word": "Ama",
+    "clean": "ama",
+    "start": 23.651,
+    "end": 23.886
+  },
+  {
+    "index": 54,
+    "word": "asıl",
+    "clean": "asıl",
+    "start": 23.951,
+    "end": 24.218
+  },
+  {
+    "index": 55,
+    "word": "şaşırtıcı",
+    "clean": "şaşırtıcı",
+    "start": 24.218,
+    "end": 24.752
+  },
+  {
+    "index": 56,
+    "word": "olay",
+    "clean": "olay",
+    "start": 24.752,
+    "end": 25.008
+  },
+  {
+    "index": 57,
+    "word": "burada",
+    "clean": "burada",
+    "start": 25.008,
+    "end": 25.361
+  },
+  {
+    "index": 58,
+    "word": "Gölgede",
+    "clean": "gölgede",
+    "start": 25.555,
+    "end": 26.252
+  },
+  {
+    "index": 59,
+    "word": "kalan",
+    "clean": "kalan",
+    "start": 26.252,
+    "end": 26.54
+  },
+  {
+    "index": 60,
+    "word": "küçük",
+    "clean": "küçük",
+    "start": 26.539,
+    "end": 26.849
+  },
+  {
+    "index": 61,
+    "word": "bir",
+    "clean": "bir",
+    "start": 26.849,
+    "end": 27.015
+  },
+  {
+    "index": 62,
+    "word": "fidan",
+    "clean": "fidan",
+    "start": 27.015,
+    "end": 27.314
+  },
+  {
+    "index": 63,
+    "word": "zorlandığında",
+    "clean": "zorlandığında",
+    "start": 27.314,
+    "end": 28.044
+  },
+  {
+    "index": 64,
+    "word": "yaşlı",
+    "clean": "yaşlı",
+    "start": 28.232,
+    "end": 28.608
+  },
+  {
+    "index": 65,
+    "word": "anne",
+    "clean": "anne",
+    "start": 28.608,
+    "end": 28.896
+  },
+  {
+    "index": 66,
+    "word": "ağaç",
+    "clean": "ağaç",
+    "start": 28.896,
+    "end": 29.095
+  },
+  {
+    "index": 67,
+    "word": "ona",
+    "clean": "ona",
+    "start": 29.117,
+    "end": 29.283
+  },
+  {
+    "index": 68,
+    "word": "gizlice",
+    "clean": "gizlice",
+    "start": 29.283,
+    "end": 29.67
+  },
+  {
+    "index": 69,
+    "word": "besin",
+    "clean": "besin",
+    "start": 29.67,
+    "end": 29.936
+  },
+  {
+    "index": 70,
+    "word": "yolluyor",
+    "clean": "yolluyor",
+    "start": 29.935,
+    "end": 30.333
+  },
+  {
+    "index": 71,
+    "word": "Bir",
+    "clean": "bir",
+    "start": 30.628,
+    "end": 30.893
+  },
+  {
+    "index": 72,
+    "word": "ağaca",
+    "clean": "ağaca",
+    "start": 31.062,
+    "end": 31.295
+  },
+  {
+    "index": 73,
+    "word": "böcekler",
+    "clean": "böcekler",
+    "start": 31.295,
+    "end": 31.751
+  },
+  {
+    "index": 74,
+    "word": "saldırdığında",
+    "clean": "saldırdığında",
+    "start": 31.751,
+    "end": 32.387
+  },
+  {
+    "index": 75,
+    "word": "ise",
+    "clean": "ise",
+    "start": 32.386,
+    "end": 32.683
+  },
+  {
+    "index": 76,
+    "word": "anında",
+    "clean": "anında",
+    "start": 32.757,
+    "end": 33.138
+  },
+  {
+    "index": 77,
+    "word": "tehlike",
+    "clean": "tehlike",
+    "start": 33.138,
+    "end": 33.509
+  },
+  {
+    "index": 78,
+    "word": "sinyali",
+    "clean": "sinyali",
+    "start": 33.509,
+    "end": 33.869
+  },
+  {
+    "index": 79,
+    "word": "yayılıyor",
+    "clean": "yayılıyor",
+    "start": 33.869,
+    "end": 34.25
+  },
+  {
+    "index": 80,
+    "word": "Komşu",
+    "clean": "komşu",
+    "start": 34.445,
+    "end": 34.883
+  },
+  {
+    "index": 81,
+    "word": "ağaçlar",
+    "clean": "ağaçlar",
+    "start": 34.883,
+    "end": 35.289
+  },
+  {
+    "index": 82,
+    "word": "saldırı",
+    "clean": "saldırı",
+    "start": 35.289,
+    "end": 35.695
+  },
+  {
+    "index": 83,
+    "word": "gelmeden",
+    "clean": "gelmeden",
+    "start": 35.695,
+    "end": 36.187
+  },
+  {
+    "index": 84,
+    "word": "savunma",
+    "clean": "savunma",
+    "start": 36.187,
+    "end": 36.55
+  },
+  {
+    "index": 85,
+    "word": "kalkanını",
+    "clean": "kalkanını",
+    "start": 36.55,
+    "end": 36.999
+  },
+  {
+    "index": 86,
+    "word": "açıyor",
+    "clean": "açıyor",
+    "start": 36.999,
+    "end": 37.373
+  },
+  {
+    "index": 87,
+    "word": "Yani",
+    "clean": "yani",
+    "start": 37.654,
+    "end": 38.201
+  },
+  {
+    "index": 88,
+    "word": "orman",
+    "clean": "orman",
+    "start": 38.201,
+    "end": 38.592
+  },
+  {
+    "index": 89,
+    "word": "tek",
+    "clean": "tek",
+    "start": 38.603,
+    "end": 38.782
+  },
+  {
+    "index": 90,
+    "word": "tek",
+    "clean": "tek",
+    "start": 38.804,
+    "end": 38.971
+  },
+  {
+    "index": 91,
+    "word": "ağaçlardan",
+    "clean": "ağaçlardan",
+    "start": 38.971,
+    "end": 39.529
+  },
+  {
+    "index": 92,
+    "word": "değil",
+    "clean": "değil",
+    "start": 39.529,
+    "end": 39.909
+  },
+  {
+    "index": 93,
+    "word": "mantarlarla",
+    "clean": "mantarlarla",
+    "start": 40.054,
+    "end": 40.712
+  },
+  {
+    "index": 94,
+    "word": "konuşan",
+    "clean": "konuşan",
+    "start": 40.712,
+    "end": 41.181
+  },
+  {
+    "index": 95,
+    "word": "dev",
+    "clean": "dev",
+    "start": 41.181,
+    "end": 41.371
+  },
+  {
+    "index": 96,
+    "word": "bir",
+    "clean": "bir",
+    "start": 41.382,
+    "end": 41.516
+  },
+  {
+    "index": 97,
+    "word": "canlıdan",
+    "clean": "canlıdan",
+    "start": 41.516,
+    "end": 41.974
+  },
+  {
+    "index": 98,
+    "word": "oluşuyor",
+    "clean": "oluşuyor",
+    "start": 41.973,
+    "end": 42.397
+  },
+  {
+    "index": 99,
+    "word": "Bir",
+    "clean": "bir",
+    "start": 42.596,
+    "end": 42.877
+  },
+  {
+    "index": 100,
+    "word": "dahaki",
+    "clean": "dahaki",
+    "start": 43.069,
+    "end": 43.429
+  },
+  {
+    "index": 101,
+    "word": "yürüyüşünde",
+    "clean": "yürüyüşünde",
+    "start": 43.44,
+    "end": 43.935
+  },
+  {
+    "index": 102,
+    "word": "bastığın",
+    "clean": "bastığın",
+    "start": 43.936,
+    "end": 44.353
+  },
+  {
+    "index": 103,
+    "word": "toprağa",
+    "clean": "toprağa",
+    "start": 44.352,
+    "end": 44.679
+  },
+  {
+    "index": 104,
+    "word": "başka",
+    "clean": "başka",
+    "start": 44.69,
+    "end": 45.039
+  },
+  {
+    "index": 105,
+    "word": "gözle",
+    "clean": "gözle",
+    "start": 45.039,
+    "end": 45.366
+  },
+  {
+    "index": 106,
+    "word": "bak",
+    "clean": "bak",
+    "start": 45.366,
+    "end": 45.614
+  }
+]

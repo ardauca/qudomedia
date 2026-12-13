@@ -1,0 +1,15 @@
+{
+  "voice": "tr-TR-AhmetNeural",
+  "perLine": true,
+  "intraGapSec": 0.08,
+  "shotGapSec": 0.14,
+  "leadSec": 0.10,
+  "tailSec": 0.45,
+  "lines": [
+    { "shot": 1, "rate": "+12%", "pitch": "+4Hz", "gapAfterSec": 0.08, "text": "Dur bir dakika!" },
+    { "shot": 1, "rate": "+12%", "pitch": "+2Hz", "text": "Ahtapotların tam üç kalbi olduğunu biliyor muydun?" },
+    { "shot": 2, "rate": "+12%", "pitch": "+2Hz", "gapAfterSec": 0.08, "text": "İkisi solungaçlara, biri ise tüm vücuda mavi kan pompalar." },
+    { "shot": 2, "rate": "+13%", "pitch": "+3Hz", "text": "Ama garip kısım şu: ahtapot yüzdüğünde ana kalbi durur!" },
+    { "shot": 3, "rate": "+11%", "pitch": "+2Hz", "text": "Bu yüzden yüzmek yerine deniz tabanında yürümeyi seçer." }
+  ]
+}

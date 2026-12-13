@@ -1,0 +1,24 @@
+{
+  "voice": "tr-TR-AhmetNeural",
+  "perLine": true,
+  "intraGapSec": 0.09,
+  "shotGapSec": 0.16,
+  "leadSec": 0.12,
+  "tailSec": 0.55,
+  "lines": [
+    { "shot": 1, "rate": "+12%", "pitch": "+4Hz", "gapAfterSec": 0.08, "text": "Dur bir dakika!" },
+    { "shot": 1, "rate": "+12%", "pitch": "+2Hz", "gapAfterSec": 0.09, "text": "Ormanda yürürken ağaçları sessiz mi sanıyorsun?" },
+    { "shot": 1, "rate": "+13%", "pitch": "+3Hz", "text": "Oysa tam ayaklarının altında devasa bir internet ağı çalışıyor!" },
+    { "shot": 2, "rate": "+12%", "pitch": "+3Hz", "gapAfterSec": 0.09, "text": "Üstelik bu ağın mimarı ağaçlar değil, mantarlar!" },
+    { "shot": 2, "rate": "+12%", "pitch": "+1Hz", "text": "Milyarlarca mikroskobik mantar ipliği tüm kökleri birbirine bağlıyor." },
+    { "shot": 3, "rate": "+13%", "pitch": "+3Hz", "gapAfterSec": 0.05, "text": "Peki bunu bedava mı yapıyorlar?" },
+    { "shot": 3, "rate": "+12%", "pitch": "+4Hz", "gapAfterSec": 0.10, "text": "Tabii ki hayır!" },
+    { "shot": 3, "rate": "+12%", "pitch": "+2Hz", "text": "Ağaçlar güneşten ürettiği şekeri veriyor; mantarlar ise topraktan su ve mineral taşıyor!" },
+    { "shot": 4, "rate": "+13%", "pitch": "+4Hz", "gapAfterSec": 0.09, "text": "Ama asıl şaşırtıcı olay burada!" },
+    { "shot": 4, "rate": "+11%", "pitch": "+1Hz", "text": "Gölgede kalan küçük bir fidan zorlandığında, yaşlı anne ağaç ona gizlice besin yolluyor." },
+    { "shot": 5, "rate": "+13%", "pitch": "+3Hz", "gapAfterSec": 0.08, "text": "Bir ağaca böcekler saldırdığında ise anında tehlike sinyali yayılıyor!" },
+    { "shot": 5, "rate": "+13%", "pitch": "+3Hz", "text": "Komşu ağaçlar saldırı gelmeden savunma kalkanını açıyor!" },
+    { "shot": 6, "rate": "+11%", "pitch": "+2Hz", "gapAfterSec": 0.12, "text": "Yani orman tek tek ağaçlardan değil, mantarlarla konuşan dev bir canlıdan oluşuyor." },
+    { "shot": 6, "rate": "+11%", "pitch": "+3Hz", "text": "Bir dahaki yürüyüşünde bastığın toprağa başka gözle bak!" }
+  ]
+}

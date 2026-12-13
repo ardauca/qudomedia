@@ -1,0 +1,21 @@
+{
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+16%",
+  "pitch": "+6Hz",
+  "leadSec": 0.15,
+  "tailSec": 0.45,
+  "lines": [
+    { "shot": 1, "text": "Dur! Ormanda yürürken ağaçları sessiz mi sanıyorsun?" },
+    { "shot": 1, "text": "Oysa tam ayaklarının altında dev bir internet ağı çalışıyor!" },
+    { "shot": 2, "text": "Üstelik bu ağın mimarı ağaçlar değil, mantarlar!" },
+    { "shot": 2, "text": "Milyarlarca mikroskobik mantar ipliği tüm kökleri birbirine bağlıyor." },
+    { "shot": 3, "text": "Peki bunu bedava mı yapıyorlar? Asla!" },
+    { "shot": 3, "text": "Ağaçlar güneşten ürettiği şekeri veriyor; mantarlar ise topraktan su ve mineral taşıyor!" },
+    { "shot": 4, "text": "Ama asıl şok burada!" },
+    { "shot": 4, "text": "Gölgede kalan küçük bir fidan zorlandığında, dev anne ağaç ona gizlice besin yolluyor." },
+    { "shot": 5, "text": "Bir ağaca böcekler saldırdığında ise anında tehlike sinyali yayılıyor!" },
+    { "shot": 5, "text": "Komşu ağaçlar saldırı gelmeden savunma kalkanını açıyor!" },
+    { "shot": 6, "text": "Yani orman tek tek ağaçlardan değil, mantarlarla konuşan dev bir canlıdan oluşuyor." },
+    { "shot": 6, "text": "Bir dahaki yürüyüşünde bastığın toprağa başka gözle bak!" }
+  ]
+}

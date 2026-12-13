@@ -1,0 +1,34 @@
+{
+  "width": 675,
+  "height": 744,
+  "headCenter": [
+    0.4044,
+    0.2554
+  ],
+  "leftEye": [
+    0.3141,
+    0.2715
+  ],
+  "rightEye": [
+    0.4948,
+    0.2769
+  ],
+  "eyeRadius": 0.0417,
+  "leftShoulder": [
+    0.1822,
+    0.5565
+  ],
+  "rightShoulder": [
+    0.5867,
+    0.5565
+  ],
+  "colors": {
+    "ink": "#1E1915",
+    "sleeveCream": "#FAF4E6",
+    "sleeveShade": "#E8DFC8",
+    "featherBrown": "#B56E3D",
+    "featherShade": "#92552C",
+    "brass": "#D4A843",
+    "lens": "#DCEEF2"
+  }
+}

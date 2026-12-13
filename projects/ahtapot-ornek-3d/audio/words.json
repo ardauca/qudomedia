@@ -1,0 +1,254 @@
+[
+  {
+    "index": 0,
+    "word": "Dur",
+    "clean": "dur",
+    "start": 0.0,
+    "end": 0.26
+  },
+  {
+    "index": 1,
+    "word": "bir",
+    "clean": "bir",
+    "start": 0.26,
+    "end": 0.46
+  },
+  {
+    "index": 2,
+    "word": "dakika!",
+    "clean": "dakika",
+    "start": 0.46,
+    "end": 0.84
+  },
+  {
+    "index": 3,
+    "word": "Ahtapotların",
+    "clean": "ahtapotların",
+    "start": 1.26,
+    "end": 1.88
+  },
+  {
+    "index": 4,
+    "word": "tam",
+    "clean": "tam",
+    "start": 1.88,
+    "end": 2.12
+  },
+  {
+    "index": 5,
+    "word": "üç",
+    "clean": "üç",
+    "start": 2.12,
+    "end": 2.36
+  },
+  {
+    "index": 6,
+    "word": "kalbi",
+    "clean": "kalbi",
+    "start": 2.36,
+    "end": 2.7
+  },
+  {
+    "index": 7,
+    "word": "olduğunu",
+    "clean": "olduğunu",
+    "start": 2.7,
+    "end": 3.0
+  },
+  {
+    "index": 8,
+    "word": "biliyor",
+    "clean": "biliyor",
+    "start": 3.0,
+    "end": 3.3
+  },
+  {
+    "index": 9,
+    "word": "muydun?",
+    "clean": "muydun",
+    "start": 3.3,
+    "end": 3.68
+  },
+  {
+    "index": 10,
+    "word": "İkisi",
+    "clean": "ikisi",
+    "start": 3.86,
+    "end": 4.14
+  },
+  {
+    "index": 11,
+    "word": "solungaçlara,",
+    "clean": "solungaçlara",
+    "start": 4.14,
+    "end": 4.88
+  },
+  {
+    "index": 12,
+    "word": "biri",
+    "clean": "biri",
+    "start": 5.1,
+    "end": 5.28
+  },
+  {
+    "index": 13,
+    "word": "ise",
+    "clean": "ise",
+    "start": 5.28,
+    "end": 5.54
+  },
+  {
+    "index": 14,
+    "word": "tüm",
+    "clean": "tüm",
+    "start": 5.54,
+    "end": 5.82
+  },
+  {
+    "index": 15,
+    "word": "vücuda",
+    "clean": "vücuda",
+    "start": 5.82,
+    "end": 6.14
+  },
+  {
+    "index": 16,
+    "word": "mavi",
+    "clean": "mavi",
+    "start": 6.14,
+    "end": 6.44
+  },
+  {
+    "index": 17,
+    "word": "kan",
+    "clean": "kan",
+    "start": 6.44,
+    "end": 6.68
+  },
+  {
+    "index": 18,
+    "word": "pompalar.",
+    "clean": "pompalar",
+    "start": 6.68,
+    "end": 7.16
+  },
+  {
+    "index": 19,
+    "word": "Ama",
+    "clean": "ama",
+    "start": 7.28,
+    "end": 7.44
+  },
+  {
+    "index": 20,
+    "word": "garip",
+    "clean": "garip",
+    "start": 7.44,
+    "end": 7.78
+  },
+  {
+    "index": 21,
+    "word": "kısım",
+    "clean": "kısım",
+    "start": 7.78,
+    "end": 8.06
+  },
+  {
+    "index": 22,
+    "word": "şu:",
+    "clean": "şu",
+    "start": 8.06,
+    "end": 8.28
+  },
+  {
+    "index": 23,
+    "word": "ahtapot",
+    "clean": "ahtapot",
+    "start": 8.54,
+    "end": 8.96
+  },
+  {
+    "index": 24,
+    "word": "yüzdüğünde",
+    "clean": "yüzdüğünde",
+    "start": 8.96,
+    "end": 9.34
+  },
+  {
+    "index": 25,
+    "word": "ana",
+    "clean": "ana",
+    "start": 9.34,
+    "end": 9.56
+  },
+  {
+    "index": 26,
+    "word": "kalbi",
+    "clean": "kalbi",
+    "start": 9.56,
+    "end": 9.9
+  },
+  {
+    "index": 27,
+    "word": "durur!",
+    "clean": "durur",
+    "start": 9.9,
+    "end": 10.14
+  },
+  {
+    "index": 28,
+    "word": "Bu",
+    "clean": "bu",
+    "start": 10.24,
+    "end": 10.38
+  },
+  {
+    "index": 29,
+    "word": "yüzden",
+    "clean": "yüzden",
+    "start": 10.38,
+    "end": 10.72
+  },
+  {
+    "index": 30,
+    "word": "yüzmek",
+    "clean": "yüzmek",
+    "start": 10.72,
+    "end": 11.12
+  },
+  {
+    "index": 31,
+    "word": "yerine",
+    "clean": "yerine",
+    "start": 11.12,
+    "end": 11.42
+  },
+  {
+    "index": 32,
+    "word": "deniz",
+    "clean": "deniz",
+    "start": 11.42,
+    "end": 11.74
+  },
+  {
+    "index": 33,
+    "word": "tabanında",
+    "clean": "tabanında",
+    "start": 11.74,
+    "end": 12.12
+  },
+  {
+    "index": 34,
+    "word": "yürümeyi",
+    "clean": "yürümeyi",
+    "start": 12.12,
+    "end": 12.54
+  },
+  {
+    "index": 35,
+    "word": "seçer.",
+    "clean": "seçer",
+    "start": 12.54,
+    "end": 12.92
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "id": "qudo-owl",
+  "displayName": "Qudo Baykuş Maskot",
+  "description": "2D cel-shaded brown owl scholar mascot with round brass glasses, maroon bow tie, dark teal vest, cream shirt, and brass magnifying glass.",
+  "visualDna": "2D flat cel-shaded cartoon illustration, bold uniform dark-brown/black ink outlines, warm medium-brown owl head and wings with four cream feather flecks on forehead, large cream facial disc, large wide round eyes with starlight highlights, round brass wire-frame glasses with a small turquoise circular highlight on the upper-right rim, small golden-yellow beak, maroon bow tie, cream button-up shirt sleeves, dark teal three-button vest with a cyan pocket pen/chalk, brown hands/wings, holding a small brass magnifying glass. Pure flat white (#FFFFFF) background, no drop shadows, no gradients.",
+  "defaultRole": "presenter_and_actor",
+  "assets": {
+    "ready": {
+      "front_bust": {
+        "raw": "raw/front_bust.webp",
+        "cutout": "cutout/front_bust.png",
+        "angle": "front",
+        "framing": "bust",
+        "expression": "neutral",
+        "mouth": "closed"
+      }
+    },
+    "planned": {
+      "angles": [
+        "front",
+        "three_quarter",
+        "side",
+        "back"
+      ],
+      "mouth": [
+        "closed",
+        "mid",
+        "open"
+      ],
+      "expressions": [
+        "neutral",
+        "happy",
+        "surprised",
+        "thinking",
+        "worried",
+        "serious"
+      ]
+    }
+  }
+}

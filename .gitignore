@@ -1,0 +1,18 @@
+node_modules/
+__pycache__/
+.agents/
+.venv/
+.venv-tts/
+*.tmp
+
+# Rendered media & temporary artifacts under projects/
+projects/*/frames/
+projects/*/_tmp/
+projects/*/_stills/
+projects/*/audio_raw/
+projects/**/tts_lines/
+projects/**/_raw_align/
+projects/**/*.mp4
+projects/**/*.wav
+projects/**/*.m4a
+projects/**/*.mp3

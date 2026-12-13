@@ -1,0 +1,22 @@
+{
+  "voice": "tr-TR-AhmetNeural",
+  "perLine": true,
+  "intraGapSec": 0.09,
+  "shotGapSec": 0.18,
+  "leadSec": 0.15,
+  "tailSec": 0.45,
+  "lines": [
+    { "shot": 1, "rate": "+18%", "pitch": "+8Hz", "text": "Dur bir dakika! Ormanda yürürken ağaçları sessiz mi sanıyorsun?" },
+    { "shot": 1, "rate": "+16%", "pitch": "+6Hz", "text": "Oysa tam ayaklarının altında devasa bir internet ağı çalışıyor!" },
+    { "shot": 2, "rate": "+15%", "pitch": "+7Hz", "text": "Üstelik bu ağın mimarı ağaçlar değil, mantarlar!" },
+    { "shot": 2, "rate": "+14%", "pitch": "+3Hz", "text": "Milyarlarca mikroskobik mantar ipliği tüm kökleri birbirine bağlıyor." },
+    { "shot": 3, "rate": "+19%", "pitch": "+9Hz", "text": "Peki bunu bedava mı yapıyorlar? Tabii ki hayır!" },
+    { "shot": 3, "rate": "+15%", "pitch": "+5Hz", "text": "Ağaçlar güneşten ürettiği şekeri veriyor; mantarlar ise topraktan su ve mineral taşıyor!" },
+    { "shot": 4, "rate": "+17%", "pitch": "+8Hz", "text": "Ama asıl şaşırtıcı olay burada!" },
+    { "shot": 4, "rate": "+13%", "pitch": "+2Hz", "text": "Gölgede kalan küçük bir fidan zorlandığında, yaşlı anne ağaç ona gizlice besin yolluyor." },
+    { "shot": 5, "rate": "+18%", "pitch": "+7Hz", "text": "Bir ağaca böcekler saldırdığında ise anında tehlike sinyali yayılıyor!" },
+    { "shot": 5, "rate": "+17%", "pitch": "+6Hz", "text": "Komşu ağaçlar saldırı gelmeden savunma kalkanını açıyor!" },
+    { "shot": 6, "rate": "+12%", "pitch": "+3Hz", "text": "Yani orman tek tek ağaçlardan değil, mantarlarla konuşan dev bir canlıdan oluşuyor." },
+    { "shot": 6, "rate": "+11%", "pitch": "+4Hz", "text": "Bir dahaki yürüyüşünde bastığın toprağa başka gözle bak!" }
+  ]
+}
