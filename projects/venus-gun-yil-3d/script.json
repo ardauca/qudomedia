@@ -1,0 +1,17 @@
+{
+  "voice": "tr-TR-AhmetNeural",
+  "perLine": true,
+  "intraGapSec": 0.08,
+  "shotGapSec": 0.14,
+  "leadSec": 0.10,
+  "tailSec": 0.45,
+  "lines": [
+    { "shot": 1, "rate": "+12%", "pitch": "+4Hz", "gapAfterSec": 0.08, "text": "Dur bir dakika!" },
+    { "shot": 1, "rate": "+12%", "pitch": "+2Hz", "text": "Doğum gününün, bir gün bile bitmeden geldiği bir gezegen var!" },
+    { "shot": 2, "rate": "+12%", "pitch": "+1Hz", "gapAfterSec": 0.08, "text": "Venüs kendi etrafında o kadar yavaş döner ki, bir günü tam 243 Dünya günü sürer." },
+    { "shot": 2, "rate": "+13%", "pitch": "+3Hz", "text": "Oysa Güneş'in etrafında dönmesi sadece 225 gün!" },
+    { "shot": 3, "rate": "+13%", "pitch": "+3Hz", "gapAfterSec": 0.08, "text": "Üstelik garip olan tek şey bu değil!" },
+    { "shot": 3, "rate": "+11%", "pitch": "+2Hz", "text": "Venüs ters yöne döner; yani burada Güneş batıdan doğup doğudan batar!" },
+    { "shot": 4, "rate": "+11%", "pitch": "+2Hz", "text": "Kısacası Venüs'te yaşasaydın, daha akşam olmadan bir yaş daha büyürdün!" }
+  ]
+}

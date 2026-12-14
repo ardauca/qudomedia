@@ -1,0 +1,518 @@
+{
+  "source": "C:\\Users\\ARDA\\Desktop\\Qudo\\projects\\venus-gun-yil-3d\\audio\\narration.wav",
+  "model": "large-v3-turbo",
+  "duration": 23.18,
+  "fps": 30,
+  "wordsPerSec": 2.76,
+  "heardExact": 58,
+  "totalWords": 63,
+  "words": [
+    {
+      "index": 0,
+      "word": "Dur",
+      "clean": "dur",
+      "start": 0.0,
+      "end": 0.26
+    },
+    {
+      "index": 1,
+      "word": "bir",
+      "clean": "bir",
+      "start": 0.26,
+      "end": 0.46
+    },
+    {
+      "index": 2,
+      "word": "dakika!",
+      "clean": "dakika",
+      "start": 0.46,
+      "end": 0.82
+    },
+    {
+      "index": 3,
+      "word": "Doğum",
+      "clean": "doğum",
+      "start": 1.06,
+      "end": 1.54
+    },
+    {
+      "index": 4,
+      "word": "gününün,",
+      "clean": "gününün",
+      "start": 1.54,
+      "end": 2.02
+    },
+    {
+      "index": 5,
+      "word": "bir",
+      "clean": "bir",
+      "start": 2.14,
+      "end": 2.32
+    },
+    {
+      "index": 6,
+      "word": "gün",
+      "clean": "gün",
+      "start": 2.32,
+      "end": 2.46
+    },
+    {
+      "index": 7,
+      "word": "bile",
+      "clean": "bile",
+      "start": 2.46,
+      "end": 2.66
+    },
+    {
+      "index": 8,
+      "word": "bitmeden",
+      "clean": "bitmeden",
+      "start": 2.66,
+      "end": 3.08
+    },
+    {
+      "index": 9,
+      "word": "geldiği",
+      "clean": "geldiği",
+      "start": 3.08,
+      "end": 3.52
+    },
+    {
+      "index": 10,
+      "word": "bir",
+      "clean": "bir",
+      "start": 3.52,
+      "end": 3.66
+    },
+    {
+      "index": 11,
+      "word": "gezegen",
+      "clean": "gezegen",
+      "start": 3.66,
+      "end": 4.08
+    },
+    {
+      "index": 12,
+      "word": "var!",
+      "clean": "var",
+      "start": 4.08,
+      "end": 4.26
+    },
+    {
+      "index": 13,
+      "word": "Venüs",
+      "clean": "venüs",
+      "start": 4.42,
+      "end": 4.7
+    },
+    {
+      "index": 14,
+      "word": "kendi",
+      "clean": "kendi",
+      "start": 4.7,
+      "end": 4.96
+    },
+    {
+      "index": 15,
+      "word": "etrafında",
+      "clean": "etrafında",
+      "start": 4.96,
+      "end": 5.52
+    },
+    {
+      "index": 16,
+      "word": "o",
+      "clean": "o",
+      "start": 5.52,
+      "end": 5.7
+    },
+    {
+      "index": 17,
+      "word": "kadar",
+      "clean": "kadar",
+      "start": 5.7,
+      "end": 5.92
+    },
+    {
+      "index": 18,
+      "word": "yavaş",
+      "clean": "yavaş",
+      "start": 5.92,
+      "end": 6.3
+    },
+    {
+      "index": 19,
+      "word": "döner",
+      "clean": "döner",
+      "start": 6.3,
+      "end": 6.6
+    },
+    {
+      "index": 20,
+      "word": "ki,",
+      "clean": "ki",
+      "start": 6.6,
+      "end": 6.78
+    },
+    {
+      "index": 21,
+      "word": "bir",
+      "clean": "bir",
+      "start": 6.98,
+      "end": 7.22
+    },
+    {
+      "index": 22,
+      "word": "günü",
+      "clean": "günü",
+      "start": 7.22,
+      "end": 7.5
+    },
+    {
+      "index": 23,
+      "word": "tam",
+      "clean": "tam",
+      "start": 7.5,
+      "end": 7.66
+    },
+    {
+      "index": 24,
+      "word": "243",
+      "clean": "243",
+      "start": 7.66,
+      "end": 8.46
+    },
+    {
+      "index": 25,
+      "word": "Dünya",
+      "clean": "dünya",
+      "start": 8.46,
+      "end": 8.7
+    },
+    {
+      "index": 26,
+      "word": "günü",
+      "clean": "günü",
+      "start": 8.7,
+      "end": 8.94
+    },
+    {
+      "index": 27,
+      "word": "sürer.",
+      "clean": "sürer",
+      "start": 8.94,
+      "end": 9.22
+    },
+    {
+      "index": 28,
+      "word": "Oysa",
+      "clean": "oysa",
+      "start": 9.44,
+      "end": 9.84
+    },
+    {
+      "index": 29,
+      "word": "Güneş'in",
+      "clean": "güneşin",
+      "start": 9.84,
+      "end": 10.22
+    },
+    {
+      "index": 30,
+      "word": "etrafında",
+      "clean": "etrafında",
+      "start": 10.22,
+      "end": 10.74
+    },
+    {
+      "index": 31,
+      "word": "dönmesi",
+      "clean": "dönmesi",
+      "start": 10.74,
+      "end": 11.12
+    },
+    {
+      "index": 32,
+      "word": "sadece",
+      "clean": "sadece",
+      "start": 11.12,
+      "end": 11.58
+    },
+    {
+      "index": 33,
+      "word": "225",
+      "clean": "225",
+      "start": 11.58,
+      "end": 12.46
+    },
+    {
+      "index": 34,
+      "word": "gün!",
+      "clean": "gün",
+      "start": 12.46,
+      "end": 12.64
+    },
+    {
+      "index": 35,
+      "word": "Üstelik",
+      "clean": "üstelik",
+      "start": 12.84,
+      "end": 13.34
+    },
+    {
+      "index": 36,
+      "word": "garip",
+      "clean": "garip",
+      "start": 13.34,
+      "end": 13.62
+    },
+    {
+      "index": 37,
+      "word": "olan",
+      "clean": "olan",
+      "start": 13.62,
+      "end": 13.84
+    },
+    {
+      "index": 38,
+      "word": "tek",
+      "clean": "tek",
+      "start": 13.84,
+      "end": 14.08
+    },
+    {
+      "index": 39,
+      "word": "şey",
+      "clean": "şey",
+      "start": 14.08,
+      "end": 14.3
+    },
+    {
+      "index": 40,
+      "word": "bu",
+      "clean": "bu",
+      "start": 14.3,
+      "end": 14.46
+    },
+    {
+      "index": 41,
+      "word": "değil!",
+      "clean": "değil",
+      "start": 14.46,
+      "end": 14.68
+    },
+    {
+      "index": 42,
+      "word": "Venüs",
+      "clean": "venüs",
+      "start": 14.92,
+      "end": 15.24
+    },
+    {
+      "index": 43,
+      "word": "ters",
+      "clean": "ters",
+      "start": 15.24,
+      "end": 15.56
+    },
+    {
+      "index": 44,
+      "word": "yöne",
+      "clean": "yöne",
+      "start": 15.56,
+      "end": 15.78
+    },
+    {
+      "index": 45,
+      "word": "döner;",
+      "clean": "döner",
+      "start": 15.78,
+      "end": 16.1
+    },
+    {
+      "index": 46,
+      "word": "yani",
+      "clean": "yani",
+      "start": 16.28,
+      "end": 16.62
+    },
+    {
+      "index": 47,
+      "word": "burada",
+      "clean": "burada",
+      "start": 16.62,
+      "end": 16.94
+    },
+    {
+      "index": 48,
+      "word": "Güneş",
+      "clean": "güneş",
+      "start": 16.94,
+      "end": 17.34
+    },
+    {
+      "index": 49,
+      "word": "batıdan",
+      "clean": "batıdan",
+      "start": 17.34,
+      "end": 17.74
+    },
+    {
+      "index": 50,
+      "word": "doğup",
+      "clean": "doğup",
+      "start": 17.74,
+      "end": 18.02
+    },
+    {
+      "index": 51,
+      "word": "doğudan",
+      "clean": "doğudan",
+      "start": 18.02,
+      "end": 18.4
+    },
+    {
+      "index": 52,
+      "word": "batar!",
+      "clean": "batar",
+      "start": 18.4,
+      "end": 18.74
+    },
+    {
+      "index": 53,
+      "word": "Kısacası",
+      "clean": "kısacası",
+      "start": 18.92,
+      "end": 19.48
+    },
+    {
+      "index": 54,
+      "word": "Venüs'te",
+      "clean": "venüste",
+      "start": 19.48,
+      "end": 19.86
+    },
+    {
+      "index": 55,
+      "word": "yaşasaydın,",
+      "clean": "yaşasaydın",
+      "start": 19.86,
+      "end": 20.52
+    },
+    {
+      "index": 56,
+      "word": "daha",
+      "clean": "daha",
+      "start": 20.8,
+      "end": 20.98
+    },
+    {
+      "index": 57,
+      "word": "akşam",
+      "clean": "akşam",
+      "start": 20.98,
+      "end": 21.36
+    },
+    {
+      "index": 58,
+      "word": "olmadan",
+      "clean": "olmadan",
+      "start": 21.36,
+      "end": 21.82
+    },
+    {
+      "index": 59,
+      "word": "bir",
+      "clean": "bir",
+      "start": 21.82,
+      "end": 22.0
+    },
+    {
+      "index": 60,
+      "word": "yaş",
+      "clean": "yaş",
+      "start": 22.0,
+      "end": 22.22
+    },
+    {
+      "index": 61,
+      "word": "daha",
+      "clean": "daha",
+      "start": 22.22,
+      "end": 22.42
+    },
+    {
+      "index": 62,
+      "word": "büyürdün!",
+      "clean": "büyürdün",
+      "start": 22.42,
+      "end": 22.84
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 0.82,
+      "text": "Dur bir dakika!",
+      "shot": 1
+    },
+    {
+      "start": 1.06,
+      "end": 4.26,
+      "text": "Doğum gününün, bir gün bile bitmeden geldiği bir gezegen var!",
+      "shot": 1
+    },
+    {
+      "start": 4.42,
+      "end": 9.22,
+      "text": "Venüs kendi etrafında o kadar yavaş döner ki, bir günü tam 243 Dünya günü sürer.",
+      "shot": 2
+    },
+    {
+      "start": 9.44,
+      "end": 12.64,
+      "text": "Oysa Güneş'in etrafında dönmesi sadece 225 gün!",
+      "shot": 2
+    },
+    {
+      "start": 12.84,
+      "end": 14.68,
+      "text": "Üstelik garip olan tek şey bu değil!",
+      "shot": 3
+    },
+    {
+      "start": 14.92,
+      "end": 18.74,
+      "text": "Venüs ters yöne döner; yani burada Güneş batıdan doğup doğudan batar!",
+      "shot": 3
+    },
+    {
+      "start": 18.92,
+      "end": 22.84,
+      "text": "Kısacası Venüs'te yaşasaydın, daha akşam olmadan bir yaş daha büyürdün!",
+      "shot": 4
+    }
+  ],
+  "shots": [
+    {
+      "shot": 1,
+      "start": 0.0,
+      "end": 4.34
+    },
+    {
+      "shot": 2,
+      "start": 4.34,
+      "end": 12.74
+    },
+    {
+      "shot": 3,
+      "start": 12.74,
+      "end": 18.83
+    },
+    {
+      "shot": 4,
+      "start": 18.83,
+      "end": 23.18
+    }
+  ]
+}

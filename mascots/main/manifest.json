@@ -1,8 +1,20 @@
 {
   "id": "qudo-owl",
   "displayName": "Qudo Baykuş Maskot",
-  "description": "2D cel-shaded brown owl scholar mascot with round brass glasses, maroon bow tie, dark teal vest, cream shirt, and brass magnifying glass.",
-  "visualDna": "2D flat cel-shaded cartoon illustration, bold uniform dark-brown/black ink outlines, warm medium-brown owl head and wings with four cream feather flecks on forehead, large cream facial disc, large wide round eyes with starlight highlights, round brass wire-frame glasses with a small turquoise circular highlight on the upper-right rim, small golden-yellow beak, maroon bow tie, cream button-up shirt sleeves, dark teal three-button vest with a cyan pocket pen/chalk, brown hands/wings, holding a small brass magnifying glass. Pure flat white (#FFFFFF) background, no drop shadows, no gradients.",
+  "description": "2D cel-shaded brown owl scholar mascot with round brass glasses, maroon bow tie, dark teal vest, cream shirt, dark brown trousers/boots, and brass magnifying glass.",
+  "referenceSheet": "reference_sheet.jpg",
+  "visualDna": "2D flat cel-shaded cartoon illustration, bold uniform dark-brown/black ink outlines (#1E1915), warm medium-brown owl head and wings (#C57746) with four cream feather flecks on forehead, large cream facial disc (#FEE8B6), large wide round eyes with starlight highlights, round brass wire-frame glasses with a small turquoise circular highlight on the upper-right rim, small golden-yellow beak (#F9BC00), maroon bow tie (#761D1F), cream button-up shirt sleeves (#FEF8EA), dark teal three-button vest (#1A494F) with a cyan pocket pen/chalk, brown hands/wings, dark brown trousers (#42281B) and boots (#352317), holding a small brass magnifying glass.",
+  "palette": {
+    "ink": "#1E1915",
+    "featherBrown": "#C57746",
+    "faceCream": "#FEE8B6",
+    "beakGold": "#F9BC00",
+    "vestTeal": "#1A494F",
+    "bowMaroon": "#761D1F",
+    "shirtCream": "#FEF8EA",
+    "trousersBrown": "#42281B",
+    "bootsBrown": "#352317"
+  },
   "defaultRole": "presenter_and_actor",
   "assets": {
     "ready": {
@@ -13,14 +25,108 @@
         "framing": "bust",
         "expression": "neutral",
         "mouth": "closed"
+      },
+      "hero_full": {
+        "raw": "reference_sheet.jpg",
+        "cutout": "cutout/hero_full.png",
+        "angle": "front",
+        "framing": "full",
+        "expression": "happy",
+        "mouth": "closed"
+      },
+      "turn_front": {
+        "raw": "reference_sheet.jpg",
+        "cutout": "cutout/turn_front.png",
+        "angle": "front",
+        "framing": "full",
+        "expression": "neutral",
+        "mouth": "closed"
+      },
+      "turn_3q_right": {
+        "raw": "reference_sheet.jpg",
+        "cutout": "cutout/turn_3q_right.png",
+        "angle": "3q_right",
+        "framing": "full",
+        "expression": "neutral",
+        "mouth": "closed"
+      },
+      "turn_side_right": {
+        "raw": "reference_sheet.jpg",
+        "cutout": "cutout/turn_side_right.png",
+        "angle": "side_right",
+        "framing": "full",
+        "expression": "neutral",
+        "mouth": "closed"
+      },
+      "turn_back": {
+        "raw": "reference_sheet.jpg",
+        "cutout": "cutout/turn_back.png",
+        "angle": "back",
+        "framing": "full",
+        "expression": "neutral",
+        "mouth": "closed"
+      },
+      "turn_3q_left": {
+        "raw": "reference_sheet.jpg",
+        "cutout": "cutout/turn_3q_left.png",
+        "angle": "3q_left",
+        "framing": "full",
+        "expression": "neutral",
+        "mouth": "closed"
+      },
+      "turn_side_left": {
+        "raw": "reference_sheet.jpg",
+        "cutout": "cutout/turn_side_left.png",
+        "angle": "side_left",
+        "framing": "full",
+        "expression": "neutral",
+        "mouth": "closed"
+      },
+      "pose_researching": {
+        "raw": "reference_sheet.jpg",
+        "cutout": "cutout/pose_researching.png",
+        "pose": "researching",
+        "framing": "full"
+      },
+      "pose_note_taking": {
+        "raw": "reference_sheet.jpg",
+        "cutout": "cutout/pose_note_taking.png",
+        "pose": "note_taking",
+        "framing": "full"
+      },
+      "pose_thinking": {
+        "raw": "reference_sheet.jpg",
+        "cutout": "cutout/pose_thinking.png",
+        "pose": "thinking",
+        "framing": "full"
+      },
+      "pose_explaining": {
+        "raw": "reference_sheet.jpg",
+        "cutout": "cutout/pose_explaining.png",
+        "pose": "explaining",
+        "framing": "full"
+      },
+      "pose_reading": {
+        "raw": "reference_sheet.jpg",
+        "cutout": "cutout/pose_reading.png",
+        "pose": "reading",
+        "framing": "full"
+      },
+      "pose_idea": {
+        "raw": "reference_sheet.jpg",
+        "cutout": "cutout/pose_idea.png",
+        "pose": "idea",
+        "framing": "full"
       }
     },
     "planned": {
       "angles": [
         "front",
-        "three_quarter",
-        "side",
-        "back"
+        "3q_right",
+        "side_right",
+        "back",
+        "3q_left",
+        "side_left"
       ],
       "mouth": [
         "closed",
@@ -30,10 +136,19 @@
       "expressions": [
         "neutral",
         "happy",
+        "excited",
         "surprised",
         "thinking",
-        "worried",
-        "serious"
+        "determined",
+        "confused",
+        "wink"
+      ],
+      "badges": [
+        "exclaim",
+        "sparkle",
+        "question",
+        "bulb",
+        "swirl"
       ]
     }
   }
